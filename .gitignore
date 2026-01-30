@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project
+logs/
+data/resultados.json
+data/resultados.xlsx
+playwright_profile/
+
+# Testing
+test_*.py
+debug_*.html
+debug_*.py
+demo.py
+
+# Environment
+.env
+.env.local

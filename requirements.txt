@@ -1,0 +1,9 @@
+pandas
+openpyxl
+selenium>=4.0.0
+webdriver-manager
+python-dotenv
+googlemaps
+requests
+beautifulsoup4
+
